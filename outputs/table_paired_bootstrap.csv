@@ -1,0 +1,5 @@
+comparison,metric,diff,lo,hi,p,p_bound,p_holm
+Morpho v2 vs Uzbek-Unigram,Boundary F1,17.2,4.7,31.1,0.0042,0.0042,0.0084
+Morpho v2 vs Uzbek-Unigram,Strict Root MBP,40.0,20.0,60.0,0.0,0.0002,0.0008
+Morpho v2 vs Uzbek-BPE,Boundary F1,14.0,3.2,25.6,0.0098,0.0098,0.0098
+Morpho v2 vs Uzbek-BPE,Strict Root MBP,30.0,10.0,50.0,0.002,0.002,0.006
